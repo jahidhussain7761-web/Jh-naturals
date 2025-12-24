@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JH Naturals – Pure & Natural Products</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#ffffff; color:#1f3d2b; }
+    header { background:#1f7a4d; color:#fff; padding:30px 20px; text-align:center; }
+    header h1 { margin:0; font-size:36px; }
+    header p { margin:10px 0 20px; font-size:18px; }
+    .btn { display:inline-block; background:#2ecc71; color:#fff; padding:12px 22px; border-radius:6px; text-decoration:none; font-weight:bold; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    h2 { color:#1f7a4d; margin-bottom:15px; }
+    .features, .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+    .box { border:1px solid #e0e0e0; border-radius:8px; padding:20px; text-align:center; }
+    .box h3 { margin-top:0; }
+    footer { background:#f4f8f6; padding:20px; text-align:center; font-size:14px; }
+  </style>
+</head>
+<body><header>
+  <h1>JH Naturals 🌿</h1>
+  <p>Pure & Natural Products</p>
+  <a class="btn" href="https://wa.me/919441625083">Order on WhatsApp</a>
+</header><section>
+  <h2>About Us</h2>
+  <p>JH Naturals ek bharosemand brand hai jo 100% pure aur natural powders banata hai. Hamare products ghar par hygienic tareeke se tayaar kiye jaate hain, bina kisi chemical ya preservative ke.</p>
+</section><section>
+  <h2>Why Choose JH Naturals?</h2>
+  <div class="features">
+    <div class="box">✔ 100% Pure & Natural</div>
+    <div class="box">✔ No Chemicals</div>
+    <div class="box">✔ No Preservatives</div>
+    <div class="box">✔ Hygienic Processing</div>
+    <div class="box">✔ Freshly Prepared</div>
+  </div>
+</section><section>
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="box"><h3>Banana Powder</h3><p>Energy & digestion support</p></div>
+    <div class="box"><h3>Green Banana Powder</h3><p>Gut health & diabetes-friendly</p></div>
+    <div class="box"><h3>Moringa Powder</h3><p>Iron & immunity booster</p></div>
+    <div class="box"><h3>Amla Powder</h3><p>Hair, skin & immunity</p></div>
+    <div class="box"><h3>Beetroot Powder</h3><p>Stamina & blood circulation</p></div>
+    <div class="box"><h3>Carrot Powder</h3><p>Eyes & skin health</p></div>
+    <div class="box"><h3>Tomato Powder</h3><p>Natural cooking enhancer</p></div>
+    <div class="box"><h3>Ginger Powder</h3><p>Digestion & cold relief</p></div>
+    <div class="box"><h3>Garlic Powder</h3><p>Heart & immunity support</p></div>
+    <div class="box"><h3>Tulsi Powder</h3><p>Cold, cough & immunity</p></div>
+    <div class="box"><h3>Ashwagandha Powder</h3><p>Stress relief & strength</p></div>
+  </div>
+</section><section>
+  <h2>Contact & Order</h2>
+  <p><strong>Phone:</strong> 9441625083</p>
+  <p><strong>Email:</strong> jahidhussain7761@gmail.com</p>
+  <a class="btn" href="https://wa.me/919441625083">Order on WhatsApp</a>
+</section><footer>
+  © 2025 JH Naturals | Pure & Natural Products
+</footer></body>
+</html>
